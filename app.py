@@ -12,7 +12,7 @@ app = Flask(__name__)
 app.secret_key = os.environ.get("FLASK_SECRET_KEY", "change-this-secret-key")
 
 ADMIN_USER = os.environ.get("ADMIN_USER", "naresh")
-ADMIN_PASS = os.environ.get("ADMIN_PASS", "naresh123")
+ADMIN_PASS = os.environ.get("ADMIN_PASS", "naresh900")
 
 
 def get_db():
